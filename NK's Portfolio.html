@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nwabuaku Onyenokwe portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a cybersecurity graduate focused on digital forensics, IT risk and remote support. Visitors read about her training, experience, forensics project, skills and how to contact her. It looks like a security-printed document with guilloche patterns, microprint and passport-style stamps, and a UV lamp that reveals hidden fluorescent marks. Also known as a resume site, CV website or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* World: security-printed document. Indigo intaglio ink on white security paper, iris-printed guilloche, red serials; UV lamp reveals fluorescent marks. */
+:root{color-scheme:light dark;--paper:light-dark(#fbfbf8,#13102b);--paper2:light-dark(#f2f1f8,#1a1638);--ink:light-dark(#1e1a4d,#eceaff);--ink2:light-dark(#4d4975,#b8b3e3);--rule:light-dark(#1e1a4d33,#eceaff2e);--field:light-dark(#1e1a4d,#0a081e);--on:#eeebff;--on2:#b9b3ea;--red:light-dark(#c93a2f,#ff7466);--rose:#e07fa3;--mint:#4fb38e;--peri:#7f8ee6;--ochre:#d9a63e;--uv:#170b47;--fy:#e6ff3f;--fo:#ff9b3d;--fc:#4cf0ff;--fp:#ff5fd2;--disp:"Archivo","Arial Narrow",system-ui,sans-serif;--mono:"Martian Mono",ui-monospace,monospace;--ease:cubic-bezier(.16,1,.3,1);--gut:clamp(20px,4vw,48px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark;--uo:.3}
+:root{--uo:.5}@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--uo:.3}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;scrollbar-color:var(--ink2) var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 var(--disp);font-stretch:100%;overflow-x:clip;-webkit-font-smoothing:antialiased;caret-color:var(--red)}
+::selection{background:var(--fy);color:#130a3a}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:2px}
+h1,h2,h3{margin:0;font-weight:780;font-stretch:118%;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(2rem,4.6vw,3.4rem)}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:var(--gut)}
+.sec{padding-block:clamp(80px,11vw,148px)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:.6em;min-height:48px;padding:0 1.25em;font:600 15px/1 var(--disp);font-stretch:108%;color:var(--ink);background:none;border:1px solid var(--ink);border-radius:2px;cursor:pointer;text-decoration:none;transition:background .2s,color .2s,box-shadow .2s,transform .15s ease-out}
+.btn{-webkit-tap-highlight-color:transparent}.btn:active{background:color-mix(in srgb,var(--ink) 12%,transparent)}.btn.pri:active{background:color-mix(in srgb,var(--ink) 80%,var(--red))}
+@media (prefers-reduced-motion:no-preference){.btn:active{transform:scale(.96)}}
+.lbl,.ico{display:inline-grid}.lbl>*,.ico>*{grid-area:1/1}.copy .l-ok,.copy .l-no,.copy .i-ok,.copy[data-state=ok] .l-idle,.copy[data-state=no] .l-idle,.copy[data-state=ok] .i-copy{visibility:hidden}.copy[data-state=ok] .l-ok,.copy[data-state=no] .l-no,.copy[data-state=ok] .i-ok{visibility:visible}
+.btn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.btn.pri{background:var(--ink);color:var(--paper);box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 4px var(--paper)}
+@media (hover:hover){.btn:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}.btn.pri:hover{background:color-mix(in srgb,var(--ink) 86%,var(--red))}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hbox{position:relative;display:grid;align-content:center;min-height:min(100svh,1000px);padding:clamp(92px,11vw,128px) var(--gut) clamp(48px,6vw,80px)}
+.hero{overflow:hidden;isolation:isolate}
+.hero.lamp-on{touch-action:none}
+.under{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:var(--uo)}
+.micro{position:absolute;inset:14px;pointer-events:none;color:var(--ink2);font:500 6px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+.micro i{position:absolute;display:block;overflow:hidden;font-style:normal;opacity:.75}
+.micro .t,.micro .b{left:0;right:0;height:8px}.micro .t{top:0}.micro .b{bottom:0}
+.micro .l,.micro .r{top:12px;bottom:12px;width:8px;writing-mode:vertical-rl}.micro .l{left:0}.micro .r{right:0}
+.micro .t,.micro .b{border-block:1px solid var(--rule);line-height:6px}
+nav.top{position:absolute;top:30px;left:0;right:0;z-index:3}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.mark{font-weight:800;font-stretch:125%;font-size:15px;letter-spacing:.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.mark b{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--ink);box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--ink);font-size:12px}
+nav.top ul{display:flex;gap:clamp(14px,2.4vw,30px);list-style:none;margin:0;padding:0;font-size:14.5px;font-weight:560}
+nav.top ul a{text-decoration:none;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 1px no-repeat;transition:background-size .35s var(--ease)}
+@media (hover:hover){nav.top ul a:hover{background-size:100% 1px}}nav.top ul a:focus-visible{background-size:100% 1px}
+@media (max-width:720px){nav.top li:not(:last-child){display:none}.micro .l,.micro .r{display:none}.micro{inset:10px}}
+.hi{position:relative;width:100%;max-width:1240px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(24px,4vw,64px);align-items:center}
+.doc-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:14px;margin-bottom:clamp(20px,3vw,32px);border-bottom:1px solid var(--rule);font-size:13.5px;color:var(--ink2);font-weight:560;font-stretch:110%}
+.ser{color:var(--red);font-family:var(--mono);font-weight:500;display:inline-flex;align-items:baseline;letter-spacing:.02em;line-height:1}
+.ser span{display:inline-block}
+.name{font-size:clamp(2.6rem,6.2vw,5.9rem);font-weight:820;font-stretch:125%;line-height:.93;letter-spacing:-.025em;margin:0 0 clamp(22px,3vw,34px)}
+.name .nm{display:block;font-kerning:none;white-space:nowrap}
+.name .nm>*{padding-bottom:.2em;margin-bottom:-.2em}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 24px;margin:0 0 clamp(22px,3vw,30px)}
+.fields div{border-top:1px solid var(--rule);padding-top:8px}
+.fields dt{font-size:12.5px;color:var(--ink2);font-weight:560;font-stretch:108%}
+.fields dd{margin:2px 0 0;font-weight:640;font-size:15.5px;line-height:1.3}
+.lead{font-size:clamp(1.08rem,1.5vw,1.25rem);line-height:1.45;max-width:36ch;margin:0 0 26px;font-weight:450}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.uvbtn .dot{width:9px;height:9px;border-radius:50%;background:var(--ink2);transition:background .2s,box-shadow .3s}
+.uvbtn[aria-pressed=true] .dot{background:#8a5cff;box-shadow:0 0 0 3px #8a5cff40}
+.hint{font-size:13.5px;color:var(--ink2);margin:14px 0 0;min-height:3em}
+.ros{position:relative;aspect-ratio:1;width:100%;max-width:560px;justify-self:end}
+.ros .rr{position:absolute;inset:0;will-change:transform}
+.ros svg{width:100%;height:100%;display:block;overflow:visible}
+.core{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.core div{width:30%;aspect-ratio:1;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--paper);box-shadow:0 0 0 1px var(--ink),0 0 0 5px var(--paper),0 0 0 6px var(--ink)}
+.core b{font-weight:850;font-stretch:125%;font-size:clamp(1.3rem,3vw,2.3rem);letter-spacing:-.02em;line-height:1}
+.core small{font-size:clamp(9px,1vw,11.5px);font-weight:600;font-stretch:115%;color:var(--ink2);margin-top:4px}
+.uvo{display:none}
+.id{position:relative}
+@media (max-width:820px){
+ .hi{grid-template-columns:minmax(0,1fr)}
+ .ros{position:absolute;top:-30px;right:-30%;width:80%;max-width:none;z-index:-1;opacity:.3;-webkit-mask-image:linear-gradient(#000 35%,transparent 62%);mask-image:linear-gradient(#000 35%,transparent 62%)}
+ .ros .core{display:none}
+ .name{font-size:clamp(2.6rem,11vw,4.6rem)}
+ .uvc .ros{opacity:1}
+ .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:420px){.btn{padding:0 1em}}
+/* UV lamp */
+.lamp{position:absolute;left:0;top:0;width:300px;height:300px;border-radius:50%;overflow:hidden;visibility:hidden;pointer-events:none;z-index:4;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);mask-image:radial-gradient(closest-side,#000 70%,transparent);will-change:transform}
+.uvl{position:absolute;left:0;top:0;background:var(--uv);will-change:transform}
+.uvl .fib{position:absolute;inset:0;width:100%;height:100%}
+.uvc{color:#a79ee666}
+.uvc *{color:inherit!important;border-color:#a79ee62e!important;background:transparent!important;box-shadow:none!important}
+.uvc .nm{color:var(--fy)!important;text-shadow:0 0 22px #e6ff3f59}
+.uvc .ser{color:var(--fo)!important}
+.uvc .core div{box-shadow:0 0 0 1px var(--fc),0 0 0 5px var(--uv),0 0 0 6px var(--fc)!important}.uvc .core b{color:var(--fc)!important}
+.uvc .ros path{stroke:var(--fc)!important}.uvc .ros .b0 path{stroke:var(--fp)!important}.uvc .ros .b2 path{stroke:var(--fy)!important}.uvc .ros .b3 path{stroke:var(--fo)!important}
+.uvc .uvo{display:block}
+.under.uvc{opacity:.38}.under.uvc g{stroke:#8b7fe0!important}
+.micro.uvc{color:var(--fc)}.micro.uvc i{opacity:.95}
+nav.uvc .mark b{border-color:var(--fp)!important;color:var(--fp)!important}nav.uvc .mark span{color:#a79ee6!important}
+.ghost{position:absolute;right:-2%;bottom:-14%;margin:0;font-weight:850;font-stretch:125%;font-size:clamp(1.6rem,3.6vw,3rem);line-height:.95;letter-spacing:-.02em;transform:rotate(-7deg);text-align:right;pointer-events:none}
+.uvc .ghost{color:var(--fo)!important;text-shadow:0 0 24px #ff9b3d59}
+/* the hidden line keeps its space on the printed page too, so it can never crowd the border strip and both layers stay aligned */
+.ghost2.uvo{display:block;visibility:hidden;margin:18px 0 0;font:500 11px/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.uvc .ghost2{visibility:visible;color:var(--fc)!important}
+</style>
+<header class="hero hbox" id="top">
+ <svg class="under" id="under" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+ <div class="micro" aria-hidden="true"><i class="t"></i><i class="b"></i><i class="l"></i><i class="r"></i></div>
+ <nav class="top" aria-label="Main">
+  <div class="wrap">
+   <a class="mark" href="#top"><b>NO</b><span>N. Onyenokwe</span></a>
+   <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#project">Project</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+   </ul>
+  </div>
+ </nav>
+ <div class="hi" id="hi">
+  <div class="id">
+   <div class="doc-h"><span>Portfolio · Cybersecurity</span><span class="ser" aria-hidden="true"><span style="font-size:11px">N°</span>&nbsp;<span style="font-size:12px">C</span><span style="font-size:13px">Y</span><span style="font-size:14px">B</span>&nbsp;<span style="font-size:16px">2</span><span style="font-size:18px">0</span><span style="font-size:20px">2</span><span style="font-size:22px">6</span></span></div>
+   <h1 class="name"><span class="nm">Nwabuaku</span> <span class="nm">Onyenokwe</span></h1>
+   <dl class="fields">
+    <div><dt>Surname</dt><dd>Onyenokwe</dd></div>
+    <div><dt>Given names</dt><dd>Nwabuaku Nkechiyenum</dd></div>
+    <div><dt>Discipline</dt><dd>Cybersecurity</dd></div>
+    <div><dt>Institution</dt><dd>Admiralty University of Nigeria</dd></div>
+    <div><dt>Class of</dt><dd class="mono">2026</dd></div>
+    <div><dt>Based in</dt><dd>Asaba, Delta State</dd></div>
+   </dl>
+   <p class="lead">Cybersecurity graduate focused on digital forensics, IT risk and remote support.</p>
+   <div class="cta">
+    <a class="btn pri" href="mailto:sonyekowe@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>Email me</a>
+    <button class="btn copy" type="button" data-copy="sonyekowe@gmail.com" data-state="idle"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" class="i-copy"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><svg viewBox="0 0 24 24" class="i-ok"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="lbl"><span class="l-idle">Copy email</span><span class="l-ok" aria-hidden="true">Copied</span><span class="l-no" aria-hidden="true">Copy blocked</span></span></button>
+    <button class="btn uvbtn" type="button" aria-pressed="false" id="uvbtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6l-1 6h-4z"/><path d="M10 9h4v11a2 2 0 0 1-4 0z"/><path d="M5 4.5 7 6M19 4.5 17 6M12 1v0"/></svg>UV lamp<span class="dot"></span></button>
+   </div>
+   <p class="sr" id="status" role="status" aria-live="polite"></p>
+   <p class="hint" id="hint">Switch on the UV lamp and move it over the page to check for hidden marks.</p>
+   <p class="uvo ghost2">TryHackMe · OverTheWire · Linux · Autopsy · Volatility</p>
+  </div>
+  <div class="ros" aria-hidden="true">
+   <div class="rr"><svg viewBox="-300 -300 600 600" id="rosette"></svg></div>
+   <div class="core"><div><b>NO</b><small>CYBER · 26</small></div></div>
+   <p class="uvo ghost">Beyond<br>the obvious</p>
+  </div>
+ </div>
+ <div class="lamp" id="lamp" aria-hidden="true"><div class="uvl hbox" id="uvl" inert><svg class="fib" id="fib" viewBox="0 0 1600 1000" preserveAspectRatio="none"></svg></div></div>
+</header>
+<main>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px);align-items:start}
+#about h2{position:sticky;top:40px}
+.big{font-size:clamp(1.35rem,2.5vw,1.95rem);line-height:1.32;font-weight:480;font-stretch:104%;margin:0 0 1.1em;max-width:30ch;letter-spacing:-.005em}
+.big strong{font-weight:720}
+.body p{max-width:62ch;margin:0 0 1em;color:var(--ink2)}
+.open{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
+.open li{border:1px solid var(--rule);padding:7px 12px;font-size:14px;font-weight:560;border-radius:2px}
+.open li:first-child{border-color:transparent;padding-left:0;color:var(--ink2);font-weight:500}
+@media (max-width:820px){#about .wrap{grid-template-columns:minmax(0,1fr)}#about h2{position:static}}
+</style>
+<section class="sec" id="about">
+ <div class="wrap">
+  <h2>Security fundamentals, learned by doing.</h2>
+  <div class="body">
+   <p class="big split">I'm a cybersecurity graduate with practical training and project work across <strong>IT risk management, digital forensics, Linux fundamentals</strong> and introductory network analysis.</p>
+   <p>I'm familiar with security controls such as VPNs, firewalls and two-factor authentication, as well as Active Directory concepts and endpoint protection practices.</p>
+   <p>I've learned hands-on through TryHackMe and OverTheWire, and built a network-centric digital forensics project on discovering evidence relevant to cyberstalking investigations, in a simulated lab environment.</p>
+   <ul class="open" aria-label="Open to">
+    <li>Open to entry-level roles in</li><li>Cybersecurity</li><li>IT support</li><li>IT risk</li><li>Digital forensics</li><li>Remote operations</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<style>
+#experience{background:var(--paper2);position:relative;overflow:hidden}
+#experience .under2{position:absolute;inset:0;width:100%;height:100%;opacity:calc(var(--uo) * .75);pointer-events:none}
+#experience .wrap{position:relative}
+.entries{margin-top:clamp(40px,6vw,72px);display:grid;gap:clamp(48px,7vw,88px)}
+.entry{display:grid;grid-template-columns:clamp(120px,17vw,210px) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:start;padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--rule)}
+.stamp{width:100%;aspect-ratio:1;display:block;overflow:visible}
+.stamp text{font-family:var(--disp);font-stretch:120%;font-weight:760;fill:currentColor}
+.s1{color:light-dark(#3a2fb0,#9d94ff);transform:rotate(-9deg)}
+.s2{color:var(--red);transform:rotate(6deg)}
+.entry h3{font-size:clamp(1.45rem,2.6vw,2.1rem)}
+.org{margin:8px 0 18px;font-weight:600;color:var(--ink2);font-stretch:108%}
+.entry ul{margin:0;padding:0;list-style:none;display:grid;gap:12px;max-width:66ch}
+.entry li{padding-left:22px;position:relative}
+.entry li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:1px;background:var(--ink)}
+@media (max-width:640px){.entry{display:block;position:relative}.entry .stamp{position:absolute;right:-4px;top:16px;width:92px}.entry h3,.entry .org{padding-right:100px}}
+</style>
+<section class="sec" id="experience">
+ <svg class="under2" id="under2" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+ <div class="wrap">
+  <h2>Where I've trained</h2>
+  <div class="entries">
+   <article class="entry">
+    <svg class="stamp s1" viewBox="0 0 220 220" aria-hidden="true">
+     <defs><path id="c1" d="M110,110 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs>
+     <g filter="url(#inkf)">
+      <circle cx="110" cy="110" r="102" fill="none" stroke="currentColor" stroke-width="5"/>
+      <circle cx="110" cy="110" r="94" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="110" cy="110" r="62" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <text font-size="13.5" letter-spacing="2.4"><textPath href="#c1" startOffset="0" textLength="500" lengthAdjust="spacing">FIDELITY BANK · NIGERIA · SIWES ·</textPath></text>
+      <text x="110" y="104" font-size="25" text-anchor="middle">IT RISK</text>
+      <text x="110" y="128" font-size="11.5" text-anchor="middle" letter-spacing="1.6">MANAGEMENT</text>
+     </g>
+    </svg>
+    <div>
+     <h3>IT Risk Management SIWES Trainee</h3>
+     <p class="org">Fidelity Bank · Nigeria</p>
+     <ul>
+      <li>Gained exposure to IT risk and security practices, including risk assessment concepts, VPNs, firewalls and two-factor authentication.</li>
+      <li>Learned about Active Directory structure, including organisational units (OUs) and forests, and Microsoft workplace tools.</li>
+      <li>Assisted with a BitLocker and device-tracking task involving computer serial-number records.</li>
+     </ul>
+    </div>
+   </article>
+   <article class="entry">
+    <svg class="stamp s2" viewBox="0 0 220 220" aria-hidden="true">
+     <g filter="url(#inkf)">
+      <rect x="8" y="40" width="204" height="140" rx="10" fill="none" stroke="currentColor" stroke-width="5"/>
+      <rect x="17" y="49" width="186" height="122" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <text x="110" y="76" font-size="12.5" text-anchor="middle" letter-spacing="1.2" textLength="166" lengthAdjust="spacingAndGlyphs">SCHOOLVILLE ACADEMY</text>
+      <path d="M30 88h160M30 140h160" stroke="currentColor" stroke-width="1.5"/>
+      <text x="110" y="121" font-size="22" text-anchor="middle">CYBER</text>
+      <text x="110" y="160" font-size="11.5" text-anchor="middle" letter-spacing="1.2" textLength="160" lengthAdjust="spacingAndGlyphs">ASABA · DELTA STATE</text>
+     </g>
+    </svg>
+    <div>
+     <h3>Cybersecurity Trainee</h3>
+     <p class="org">Schoolville Academy · Asaba, Delta State</p>
+     <ul>
+      <li>Built foundational cybersecurity knowledge through guided practical learning on Linux, networking and web security topics.</li>
+      <li>Practised networking and information-gathering commands and tools, including ping, traceroute, whois, dig and introductory port and network discovery.</li>
+      <li>Studied ethical hacking concepts and introductory web vulnerabilities, including SQL injection, in a learning environment.</li>
+     </ul>
+    </div>
+   </article>
+  </div>
+ </div>
+ <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="inkf" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.4 1.75" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="c"/><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="1" seed="3" result="w"/><feDisplacementMap in="c" in2="w" scale="3"/></filter></svg>
+</section>
+
+<style>
+#project{background:var(--field);color:var(--on)}
+#project .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:start}
+.ptag{display:inline-block;font-size:13.5px;font-weight:600;font-stretch:110%;color:var(--on2);margin:0 0 18px}
+#project h2{font-size:clamp(2.2rem,5vw,3.8rem);margin-bottom:16px}
+.psub{font-size:clamp(1.05rem,1.5vw,1.2rem);line-height:1.45;color:var(--on2);margin:0 0 clamp(28px,4vw,44px);max-width:58ch}
+.plate{margin:0}
+/* edges feather out so the glow never shows a boundary and never spills onto the text beside it */
+.pwrap{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(transparent,#000 4%,#000 96%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(transparent,#000 4%,#000 96%,transparent);mask-composite:intersect}
+.uvl.pl{background:transparent}
+/* no panel: the network sits on the section itself; the lamp is a soft violet glow that makes the traces fluoresce */
+.pbox{position:relative;color:#cfcaf3;overflow:hidden;aspect-ratio:5/3}
+.pbox.tall{aspect-ratio:600/1010}
+.pbox svg{position:absolute;inset:0;width:100%;height:100%}
+.nl{position:absolute;transform:translateX(-50%);font-size:13px;font-weight:620;font-stretch:108%;white-space:nowrap;line-height:1.2;text-align:center}
+.tg{position:absolute;width:max-content;max-width:140px;font-size:12.5px;line-height:1.25;font-weight:600;color:var(--fy);display:none}
+.tg b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--fy);color:#130a3a;font:600 11px/1 var(--mono);margin-right:6px;vertical-align:-4px}
+.tg small{display:block;font-size:11.5px;font-weight:500;color:var(--fc);margin-top:2px}
+.tg{text-align:center}.tg[data-a=t]{transform:translate(-50%,-100%)}.tg[data-a=b]{transform:translate(-50%,0)}
+.pl .tg{display:block}
+.pl .tg,.pl .mk{opacity:clamp(0,calc(var(--p,6) - var(--i)),1)}
+#lamp2{opacity:clamp(0,var(--p,6),1)}
+#lamp2::before{content:"";position:absolute;inset:0;background:radial-gradient(closest-side,#3a1e98cc 0%,#2e188066 40%,#2e188000 72%);opacity:var(--gl,1)}
+.lamp.still .uvl{width:100%!important;height:100%!important}
+.pl .nl{color:#efeaff}
+.pl svg .mk{display:inline}
+.pbox .mk{display:none}
+figcaption{font-size:13.5px;color:var(--on2);margin-top:14px;max-width:60ch}
+.steps{list-style:none;margin:0 0 36px;padding:0;counter-reset:s;border-top:1px solid #eeebff2e}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.4em minmax(0,1fr);padding:13px 0;border-bottom:1px solid #eeebff2e;font-weight:560}
+.steps li::before{content:counter(s);font:500 13px/1.9 var(--mono);color:var(--fy)}
+.h4{font-size:13.5px;font-weight:600;color:var(--on2);margin:0 0 12px;font-stretch:110%}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.tools li{padding:9px 14px;border:1px solid #eeebff55;font-weight:640;font-stretch:112%;border-radius:2px}
+.note{font-size:14.5px;color:var(--on2);border-left:0;padding:14px 16px;background:#eeebff12;border-radius:2px;margin:0}
+.ptext p{max-width:60ch}
+@media (max-width:900px){#project .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="project">
+ <div class="wrap">
+  <div>
+   <p class="ptag">Selected project · Digital forensics</p>
+   <h2>Beyond the Obvious</h2>
+   <p class="psub">A network-centric approach to discovering hidden evidence in cyberstalking investigations: how network-related evidence can support a forensic case when device evidence alone falls short.</p>
+   <figure class="plate" id="plate">
+    <div class="pwrap"><div class="pbox" id="pbox"></div>
+    <div class="lamp" id="lamp2" aria-hidden="true"><div class="uvl pl" id="uvl2" inert></div></div></div>
+    <figcaption id="pcap">Scroll to sweep the lamp along the network. Traces light up at each hop: memory artefacts, router logs, IP assignment records, account metadata and disk artefacts. This is an illustration of the idea, not data from the project.</figcaption>
+   </figure>
+  </div>
+  <div class="ptext">
+   <p class="h4">How the project is built</p>
+   <ol class="steps">
+    <li>System analysis</li>
+    <li>Existing versus proposed system</li>
+    <li>Methodology</li>
+    <li>Scope</li>
+    <li>A proposed evidence-discovery approach</li>
+   </ol>
+   <p class="h4">Tools used in a simulated lab</p>
+   <ul class="tools"><li>Autopsy</li><li>ProDiscover</li><li>Volatility</li></ul>
+   <p style="color:var(--on2);margin:0 0 24px">I presented the project with a focus on both the value and the limitations of combining network-related evidence with digital-forensics methods.</p>
+   <p class="note">Lab work only. The project did not involve real-world case investigations.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+#skills h2{margin-bottom:clamp(36px,5vw,60px)}
+.ledger{display:grid}
+.lr{display:grid;grid-template-columns:minmax(0,.34fr) minmax(0,.66fr);gap:12px clamp(20px,4vw,56px);padding:22px 0 24px;position:relative}
+.lr::after{content:"";display:none}
+.mp{position:absolute;left:0;right:0;top:0;height:7px;overflow:hidden;font:500 5.5px/7px var(--mono);letter-spacing:.12em;color:var(--ink2);white-space:nowrap;transform-origin:0 50%;border-top:1px solid var(--rule)}
+.lr h3{font-size:clamp(1.15rem,1.9vw,1.45rem);font-stretch:115%}
+.lr p{margin:0;font-size:16.5px;line-height:1.55;color:var(--ink2);max-width:64ch}
+.lr p b{color:var(--ink);font-weight:620}
+@media (max-width:640px){.lr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="skills">
+ <div class="wrap">
+  <h2>Technical skills</h2>
+  <div class="ledger" id="ledger"></div>
+ </div>
+</section>
+
+<style>
+#labs{background:var(--paper2)}
+#labs .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,110px)}
+.plat{display:grid;gap:clamp(28px,4vw,40px);margin-top:clamp(28px,4vw,44px)}
+.plat h3{font-size:clamp(1.7rem,3.2vw,2.5rem);font-stretch:125%;font-weight:840}
+.plat p{margin:8px 0 0;color:var(--ink2);max-width:52ch}
+.edu{border:1px solid var(--ink);box-shadow:inset 0 0 0 5px var(--paper2),inset 0 0 0 6px var(--ink);padding:clamp(26px,4vw,44px);align-self:start;position:relative}
+.edu .ser{position:absolute;top:18px;right:20px}
+.edu h3{font-size:clamp(1.6rem,3vw,2.3rem);margin:22px 0 6px}
+.edu .org{margin:0 0 20px}
+.edu p:last-child{margin:0;color:var(--ink2)}
+@media (max-width:820px){#labs .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="labs">
+ <div class="wrap">
+  <div>
+   <h2>Hands-on labs</h2>
+   <div class="plat">
+    <div><h3>TryHackMe</h3><p>Cybersecurity learning paths and introductory practical exercises, plus the Linux fundamentals path.</p></div>
+    <div><h3>OverTheWire</h3><p>Bandit: beginner Linux command-line practice, alongside core networking concepts.</p></div>
+    <div><p style="margin:0">Across both, I explored introductory reconnaissance, port-scanning concepts, NetBIOS and Netdiscover in guided learning environments.</p></div>
+   </div>
+  </div>
+  <div class="edu">
+   <span class="ser" aria-hidden="true"><span style="font-size:12px">2</span><span style="font-size:14px">0</span><span style="font-size:16px">2</span><span style="font-size:18px">6</span></span>
+   <p class="h4" style="color:var(--ink2);margin:0">Education</p>
+   <h3>Cybersecurity</h3>
+   <p class="org">Admiralty University of Nigeria · Class of 2026</p>
+   <p>Focus: cybersecurity fundamentals, digital forensics, network concepts, IT risk and security practices.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+#contact{background:var(--field);color:var(--on);position:relative;overflow:hidden;padding-bottom:0}
+#contact h2{max-width:24ch;font-size:clamp(1.9rem,4.2vw,3.3rem)}
+#contact .wrap>p{color:var(--on2);max-width:56ch;margin:20px 0 0}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:clamp(34px,5vw,56px) 0 0}
+.mail a.addr{font-size:clamp(1.5rem,4.4vw,3.2rem);font-weight:760;font-stretch:112%;letter-spacing:-.015em;text-decoration:none;background:linear-gradient(var(--fy),var(--fy)) 0 100%/100% 2px no-repeat;padding-bottom:4px;overflow-wrap:anywhere;transition:color .2s}
+@media (hover:hover){.mail a.addr:hover{color:var(--fy)}}
+#contact .btn{color:var(--on);border-color:#eeebff88}
+@media (hover:hover){#contact .btn:hover{background:#eeebff18}}
+.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin:34px 0 0;padding:0;list-style:none}
+.facts li span{display:block;font-size:12.5px;color:var(--on2);font-weight:560}
+.facts li a,.facts li b{font-weight:620;font-size:17px;text-decoration:none}
+.mrz{margin:clamp(72px,10vw,120px) 0 0;padding:22px var(--gut) 26px;background:#fbfbf8;color:#1e1a4d;font:500 clamp(8px,2.05vw,17px)/1.7 var(--mono);letter-spacing:.12em;white-space:nowrap;overflow:hidden}
+.mrz div{max-width:1240px;margin-inline:auto}
+footer{background:#fbfbf8;color:#4d4975;font-size:13px;padding:0 var(--gut) 26px}
+footer div{max-width:1240px;margin-inline:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:1px solid #1e1a4d22;padding-top:14px}
+</style>
+<section class="sec" id="contact">
+ <div class="wrap">
+  <h2>Open to entry-level roles in cybersecurity, IT risk, forensics, IT support and remote work.</h2>
+  <p>I'm comfortable learning new tools independently and documenting technical work clearly.</p>
+  <div class="mail">
+   <a class="addr" href="mailto:sonyekowe@gmail.com">sonyekowe@gmail.com</a>
+   <button class="btn copy" type="button" data-copy="sonyekowe@gmail.com" data-state="idle"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" class="i-copy"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><svg viewBox="0 0 24 24" class="i-ok"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="lbl"><span class="l-idle">Copy email</span><span class="l-ok" aria-hidden="true">Copied</span><span class="l-no" aria-hidden="true">Copy blocked</span></span></button>
+  </div>
+  <ul class="facts">
+   <li><span>Phone</span><a href="tel:+2348166183416" class="mono">0816 618 3416</a></li>
+   <li><span>Location</span><b>Asaba, Delta State, Nigeria</b></li>
+   <li><span>Availability</span><b>Entry-level and remote roles</b></li>
+  </ul>
+ </div>
+ <div class="mrz" aria-hidden="true"><div><div class="ml">PTF&lt;NGAONYENOKWE&lt;&lt;NWABUAKU&lt;NKECHIYENUM&lt;&lt;&lt;&lt;&lt;</div><div class="ml">CYBERSECURITY&lt;&lt;FORENSICS&lt;&lt;ITRISK&lt;&lt;2026&lt;&lt;&lt;&lt;</div></div></div>
+</section>
+</main>
+<footer><div><span>Portfolio of Onyenokwe Nwabuaku Nkechiyenum</span><span>Asaba, Nigeria · 2026</span></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/DrawSVGPlugin.min.js"></script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const TAU=Math.PI*2,NS="http://www.w3.org/2000/svg";
+const f1=n=>Math.round(n*10)/10;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- skills ledger (data) ---------- */
+const skills=[
+ ["Cybersecurity","Security fundamentals, network concepts, the OSI model, basic reconnaissance concepts, HTTP and SQL injection concepts."],
+ ["IT risk and controls","Risk assessment exposure, <b>VPNs, firewalls, two-factor authentication</b>, BitLocker and device and serial-number tracking."],
+ ["Digital forensics","<b>Autopsy, ProDiscover and Volatility</b> (project and lab use) and evidence-discovery concepts."],
+ ["Systems and tools","Linux fundamentals, Windows, <b>Active Directory OUs and forests</b>, and exposure to Microsoft 365 and Workspace."],
+ ["Networking","<b>ping, traceroute, whois and dig</b>, and introductory Wireshark learning."],
+ ["Work skills","Documentation, troubleshooting, research, communication, attention to detail and independent learning."]
+];
+const micro="NWABUAKU ONYENOKWE · CYBERSECURITY · DIGITAL FORENSICS · IT RISK · REMOTE SUPPORT · ";
+$("#ledger").innerHTML=skills.map(([h,p])=>`<div class="lr"><div class="mp" aria-hidden="true">${micro.repeat(14)}</div><h3>${h}</h3><p>${p}</p></div>`).join("");
+$$(".micro i").forEach(i=>i.textContent=micro.repeat(24));
+
+/* ---------- iris-printed underprint waves ---------- */
+function waves(svg,id,lines,amp,seed){
+ let d=`<defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1600" y2="0"><stop offset="0" stop-color="#e07fa3"/><stop offset=".35" stop-color="#d9a63e"/><stop offset=".62" stop-color="#4fb38e"/><stop offset="1" stop-color="#7f8ee6"/></linearGradient></defs><g fill="none" stroke="url(#${id})" stroke-width=".7" vector-effect="non-scaling-stroke">`;
+ for(let i=0;i<lines;i++){
+  const y0=1000*(i+.5)/lines;let p="";
+  for(let x=0;x<=1600;x+=10){
+   const y=y0+amp*Math.sin(x*TAU/260+i*.55+seed)+amp*.6*Math.sin(x*TAU/610-i*.3);
+   p+=(x?"L":"M")+x+" "+f1(y);
+  }
+  d+=`<path d="${p}" vector-effect="non-scaling-stroke"/>`;
+ }
+ svg.innerHTML=d+"</g>";
+}
+waves($("#under"),"irisA",36,15,0);
+waves($("#under2"),"irisB",30,12,2);
+
+/* ---------- guilloche rosette ---------- */
+const bands=[
+ {R:248,a:20,n:24,k:14,col:"url(#rgA)"},
+ {R:186,a:28,n:12,k:14,col:"url(#rgC)",op:.8},
+ {R:128,a:26,n:9,k:10,col:"url(#rgB)",m:{n:27,a:6}},
+ {R:84,a:12,n:18,k:8,col:"#c93a2f",op:.7}
+];
+let rs=`<defs><linearGradient id="rgA" gradientUnits="userSpaceOnUse" x1="-300" y1="-300" x2="300" y2="300"><stop offset="0" stop-color="#e07fa3"/><stop offset=".5" stop-color="#d9a63e"/><stop offset="1" stop-color="#4fb38e"/></linearGradient><linearGradient id="rgB" gradientUnits="userSpaceOnUse" x1="300" y1="-300" x2="-300" y2="300"><stop offset="0" stop-color="#7f8ee6"/><stop offset="1" stop-color="#e07fa3"/></linearGradient><linearGradient id="rgC" gradientUnits="userSpaceOnUse" x1="0" y1="-300" x2="0" y2="300"><stop offset="0" stop-color="#4fb38e"/><stop offset="1" stop-color="#1e1a4d"/></linearGradient></defs>`;
+bands.forEach((b,bi)=>{
+ rs+=`<g class="b${bi}" fill="none" stroke="${b.col}" stroke-width="${bi===1?.8:1.1}" ${b.op?`opacity="${b.op}"`:""}>`;
+ for(let i=0;i<b.k;i++){
+  const ph=i*(TAU/b.n)/b.k*2;let p="";const st=b.n*28;
+  for(let s=0;s<=st;s++){
+   const t=s/st*TAU;
+   const r=b.R+b.a*Math.sin(b.n*t+ph)+(b.m?b.m.a*Math.sin(b.m.n*t-ph):0);
+   p+=(s?"L":"M")+f1(r*Math.cos(t))+" "+f1(r*Math.sin(t));
+  }
+  rs+=`<path d="${p}Z"/>`;
+ }
+ rs+="</g>";
+});
+const ros=$("#rosette");ros.innerHTML=rs;
+
+/* ---------- UV layer for hero: clone the document, add fibres ---------- */
+const hero=$("#top"),hi=$("#hi"),uvl=$("#uvl"),lamp=$("#lamp");
+const clone=hi.cloneNode(true);
+clone.removeAttribute("id");clone.classList.add("uvc");
+$$("[id]",clone).forEach(e=>e.removeAttribute("id"));
+$$("a,button",clone).forEach(e=>e.setAttribute("tabindex","-1"));
+{const ch=$("h1",clone),d=document.createElement("div");d.className=ch.className;d.innerHTML=ch.innerHTML;ch.replaceWith(d);}
+uvl.appendChild(clone);
+/* the frame around the document goes under the lamp too: faint underprint and menu, glowing microprint */
+for(const sel of [".under",".micro","nav.top"]){
+ const c=$(sel,hero).cloneNode(true);c.classList.add("uvc");c.removeAttribute("id");
+ $$("[id]",c).forEach(e=>e.removeAttribute("id"));$$("a",c).forEach(e=>e.setAttribute("tabindex","-1"));
+ uvl.insertBefore(c,clone);
+}
+{
+ const cols=["#e6ff3f","#ff9b3d","#4cf0ff","#ff5fd2"];let rnd=7,fb="";
+ const R=()=>(rnd=(rnd*16807)%2147483647)/2147483647;
+ for(let i=0;i<110;i++){
+  const x=R()*1600,y=R()*1000,a=R()*TAU,l=14+R()*30,c=R()*22-11;
+  const x2=x+Math.cos(a)*l,y2=y+Math.sin(a)*l*1.6;
+  fb+=`<path d="M${f1(x)} ${f1(y)}Q${f1((x+x2)/2+c)} ${f1((y+y2)/2-c)} ${f1(x2)} ${f1(y2)}" stroke="${cols[i%4]}" stroke-width="1.3" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".85"/>`;
+ }
+ $("#fib").innerHTML=fb;
+}
+
+/* lamp controller: a round window moving over a counter-moving UV copy (compositor-only transforms) */
+function makeLamp(box,lampEl,layer){
+ const st={x:0,y:0,s:0,R:150,still:false};
+ const paint=()=>{
+  if(st.still){layer.style.transform="none";return;}
+  lampEl.style.width=lampEl.style.height=st.R*2+"px";
+  lampEl.style.transform=`translate3d(${st.x-st.R}px,${st.y-st.R}px,0) scale(${st.s})`;
+  layer.style.transform=`translate3d(${st.R-st.x}px,${st.R-st.y}px,0)`;
+  lampEl.style.visibility=st.s>.002?"visible":"hidden";
+ };
+ const size=()=>{layer.style.width=box.offsetWidth+"px";layer.style.height=box.offsetHeight+"px";};
+ const ro=new ResizeObserver(()=>{size();paint();});ro.observe(box);
+ size();paint();
+ return {st,paint,still(v){st.still=v;lampEl.classList.toggle("still",v);lampEl.style.cssText=v?"visibility:visible;transform:none;width:100%;height:100%;left:0;top:0;border-radius:0;will-change:auto;-webkit-mask-image:none;mask-image:none":"";paint();}};
+}
+const H=makeLamp(hero,lamp,uvl);
+const heroR=()=>Math.max(92,Math.min(190,hero.offsetWidth*.13));
+
+/* ---------- project plate: network diagram drawn from data ---------- */
+const plate=$("#plate"),pbox=$("#pbox"),uvl2=$("#uvl2"),lamp2=$("#lamp2");
+const nodes=[
+ {t:"Suspect device",ic:"laptop",ev:"Memory artefacts",tool:"Volatility"},
+ {t:"Home router",ic:"router",ev:"DHCP and router logs"},
+ {t:"ISP gateway",ic:"tower",ev:"IP assignment records"},
+ {t:"Platform servers",ic:"servers",ev:"Account and login metadata"},
+ {t:"Victim device",ic:"phone",ev:"Disk artefacts",tool:"Autopsy, ProDiscover"}
+];
+const LAY={
+ wide:{w:1000,h:600,p:[[120,400],[310,210],[500,400],[690,210],[880,400]],a:["t","t","t","t","t"]},
+ tall:{w:600,h:1010,p:[[150,110],[440,280],[150,450],[440,620],[150,790]],a:["b","b","b","b","b"]}
+};
+const icon={
+ laptop:`<rect x="-34" y="-28" width="68" height="42" rx="3"/><path d="M-46 20h92l-7 9h-78z"/><path d="M-22 -14h30M-22 -4h18"/>`,
+ router:`<rect x="-36" y="-10" width="72" height="28" rx="5"/><path d="M-22 -10v-24M22 -10v-24M-14 -40a20 20 0 0 1 28 0"/><circle cx="-20" cy="4" r="2.5"/><circle cx="-10" cy="4" r="2.5"/><path d="M8 4h16"/>`,
+ tower:`<path d="M0 -40-26 34M0 -40 26 34M-18 12h36M-11 -10h22M-24 26h48M-18 12 11 -10M18 12-11 -10"/><path d="M-16 -46a22 22 0 0 1 32 0M-24 -54a34 34 0 0 1 48 0"/>`,
+ servers:`<rect x="-34" y="-38" width="68" height="20" rx="3"/><rect x="-34" y="-12" width="68" height="20" rx="3"/><rect x="-34" y="14" width="68" height="20" rx="3"/><path d="M-24 -28h4M-24 -2h4M-24 24h4M10 -28h16M10 -2h16M10 24h16"/>`,
+ phone:`<rect x="-20" y="-36" width="40" height="72" rx="7"/><path d="M-7 26h14M-12 -24h24"/>`
+};
+let curLay="";
+function plateSVG(L,uv){
+ const pts=L.p;let s=`<svg viewBox="0 0 ${L.w} ${L.h}" aria-hidden="true">`;
+ s+=`<g fill="none" stroke="${uv?"#d9cfff":"#8f88cf"}" stroke-width="2" class="ink" stroke-linecap="round">`;
+ for(let i=0;i<pts.length-1;i++){
+  const [ax,ay]=pts[i],[bx,by]=pts[i+1];
+  const dir=bx>ax?1:-1,sx=ax+48*dir,ex=bx-48*dir,mx=(sx+ex)/2;
+  const d=`M${sx} ${ay}C${mx} ${ay},${mx} ${by},${ex} ${by}`;
+  s+=`<path class="lk" d="${d}"/>`;
+ }
+ s+=`</g><g fill="none" stroke="${uv?"#e6deff":"#a49ee0"}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="ink">`;
+ /* icons sit at 80% inside their rings, nudged so each one's visual centre (antennas and signal arcs included) is the ring's centre */
+ const oy={laptop:0,router:9,tower:8,servers:2,phone:0};
+ pts.forEach(([x,y],i)=>{const ic=nodes[i].ic;s+=`<g transform="translate(${x} ${y+oy[ic]}) scale(.8)" stroke-width="3">${icon[ic]}</g>`;});
+ s+=`</g>`;
+ pts.forEach(([x,y],i)=>{s+=`<g class="mk" style="--i:${i+1}"><circle cx="${x}" cy="${y}" r="52" fill="none" stroke="#e6ff3f" stroke-width="2" stroke-dasharray="4 7"/></g>`;});
+ s+="</svg>";
+ pts.forEach(([x,y],i)=>{s+=`<span class="nl" style="left:${x/L.w*100}%;top:${(y+58)/L.h*100}%">${nodes[i].t}</span>`;});
+ if(uv)pts.forEach(([x,y],i)=>{
+  const a=L.a[i],n=nodes[i];
+  const tx=x,ty=a==="t"?y-76:y+98;
+  s+=`<span class="tg" data-a="${a}" style="--i:${i+1};left:${tx/L.w*100}%;top:${ty/L.h*100}%"><b>${i+1}</b>${n.ev}${n.tool?`<small>${n.tool}</small>`:""}</span>`;
+ });
+ return s;
+}
+const P=makeLamp(pbox,lamp2,uvl2);
+function buildPlate(){
+ const tall=pbox.offsetWidth<560||innerWidth<600;
+ const key=tall?"tall":"wide";if(key===curLay)return false;
+ curLay=key;pbox.classList.toggle("tall",tall);
+ pbox.innerHTML=plateSVG(LAY[key],false);
+ uvl2.innerHTML=`<div class="pbox${tall?" tall":""}" style="background:transparent;border-radius:0;box-shadow:none;width:100%;height:100%;aspect-ratio:auto">${plateSVG(LAY[key],true)}</div>`;
+ return true;
+}
+buildPlate();
+const plPt=i=>{const L=LAY[curLay],dy=curLay==="tall"?48:-34;return {x:L.p[i][0]/L.w*pbox.offsetWidth,y:(L.p[i][1]+dy)/L.h*pbox.offsetHeight};};
+const plR=()=>Math.max(78,Math.min(170,pbox.offsetWidth*(curLay==="tall"?.3:.17)));
+
+const pcap=$("#pcap"),capScroll=pcap.textContent;
+function plateStill(v){P.still(v);pcap.textContent=v?"Under the UV lamp, traces show at each hop: memory artefacts, router logs, IP assignment records, account metadata and disk artefacts. This is an illustration of the idea, not data from the project.":capScroll;}
+if(!(window.gsap&&window.ScrollTrigger))plateStill(true);
+
+/* ---------- copy email ---------- */
+const status=$("#status"),hint=$("#hint"),hintC=$(".hint",clone);
+/* the hint lives in both the page and its UV copy: change them together so the two layouts stay aligned */
+const setHint=(t,email)=>{for(const el of [hint,hintC]){el.textContent=t;if(email){const b=document.createElement("strong");b.className="em";b.textContent=email;el.append(b);}}return $(".em",hint);};
+const legacyCopy=t=>{try{const a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.cssText="position:fixed;opacity:0;top:0;left:0";document.body.appendChild(a);a.select();const r=document.execCommand("copy");a.remove();return r;}catch(e){return false;}};
+const selectText=el=>{try{const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);}catch(e){}};
+$$(".copy").forEach(b=>{if(b.closest(".uvc"))return;let timer=0,n=0;b.addEventListener("click",async()=>{
+ const id=++n,t=b.dataset.copy;clearTimeout(timer);b.dataset.state="idle";
+ let ok=false;try{await navigator.clipboard.writeText(t);ok=true;}catch(e){ok=legacyCopy(t);}
+ if(id!==n)return;
+ b.dataset.state=ok?"ok":"no";
+ status.textContent=ok?"Email address copied":"Copying was blocked. The address is "+t;
+ if(!ok){
+  let el=b.closest("#contact")?$("#contact .addr"):null;
+  if(!el)el=setHint("Copying is blocked here. Email: ",t);
+  selectText(el);
+ }
+ timer=setTimeout(()=>{b.dataset.state="idle";},2000);
+});});
+
+/* ---------- lamp toggle + pointer (works without GSAP too) ---------- */
+const btn=$("#uvbtn");let on=false,demo=null;
+const coarse=matchMedia("(pointer: coarse)").matches,hintOff="Switch on the UV lamp, then drag your finger over the page to check for hidden marks.";
+if(coarse)setHint(hintOff);
+const G=window.gsap;
+const moveTo=(x,y,dur)=>{if(G){G.to(H.st,{x,y,duration:dur,ease:"power3.out",overwrite:"auto",onUpdate:H.paint});}else{H.st.x=x;H.st.y=y;H.paint();}};
+const setOn=v=>{
+ on=v;btn.setAttribute("aria-pressed",v);
+ if(demo){demo.kill();demo=null;}
+ H.st.R=heroR();
+ if(v&&H.st.s<.01){const r=$(".ros",hi).getBoundingClientRect(),h=hero.getBoundingClientRect();H.st.x=r.left-h.left+r.width/2;H.st.y=r.top-h.top+r.height/2;}
+ if(G)G.to(H.st,{s:v?1:0,duration:v?.55:.3,ease:v?"expo.out":"power2.in",onUpdate:H.paint});else{H.st.s=v?1:0;H.paint();}
+ hero.style.cursor=v?"crosshair":"";
+ hero.classList.toggle("lamp-on",v);
+ if(coarse)setHint(v?"Drag to move the lamp. Switch it off to scroll the page.":hintOff);
+};
+btn.addEventListener("click",()=>setOn(!on));
+/* touch: the lamp rides a little above the fingertip so the finger never covers what it reveals */
+const ptr=e=>{if(!on)return;const h=hero.getBoundingClientRect(),touch=e.pointerType!=="mouse";moveTo(e.clientX-h.left,e.clientY-h.top-(touch?H.st.R*.55:0),touch?.18:.35);};
+hero.addEventListener("pointermove",ptr);
+hero.addEventListener("pointerdown",e=>{if(e.target.closest("a,button"))return;if(on&&e.pointerType!=="mouse")try{hero.setPointerCapture(e.pointerId);}catch(_){}ptr(e);});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&on)setOn(false);});
+
+/* ---------- motion ---------- */
+if(G&&window.ScrollTrigger){
+ const plug=[ScrollTrigger];if(window.SplitText)plug.push(SplitText);if(window.DrawSVGPlugin)plug.push(DrawSVGPlugin);
+ G.registerPlugin(...plug);
+ G.defaults({ease:"expo.out",duration:.8});
+
+ /* plate: on laptops and wider screens it plays by itself once it comes into view; on phones it follows the scroll */
+ const mm=G.matchMedia();
+ const TRACES="memory artefacts, router logs, IP assignment records, account metadata and disk artefacts. This is an illustration of the idea, not data from the project.";
+ let plateTL=null,plateFull=false;
+ const flood=()=>{const w=pbox.offsetWidth,h=pbox.offsetHeight;return {x:w/2,y:h/2,R:Math.hypot(w,h)*.75};};
+ const arm=()=>{ScrollTrigger.create({trigger:pbox,start:"top 70%",once:true,onEnter:()=>plateTL&&plateTL.play()});};
+ mm.add({motion:"(prefers-reduced-motion: no-preference)",still:"(prefers-reduced-motion: reduce)",wide:"(min-width: 900px)"},c=>{
+  const {still,wide}=c.conditions;
+  if(still){
+   plateStill(true);
+   if(wide){
+    /* calm, autoplay: the plate turns to UV, then each hop's trace fades in after the last */
+    pcap.textContent="Under UV light, traces show up one hop at a time: "+TRACES;
+    G.set(lamp2,{"--p":0});
+    plateTL=G.timeline({paused:true}).to(lamp2,{"--p":1,duration:.45,ease:"power1.inOut"});
+    for(let k=2;k<=6;k++)plateTL.to(lamp2,{"--p":k,duration:.32,ease:"power1.inOut"},"+=.12");
+    arm();
+   }else{
+    pcap.textContent="Scroll to put the network under UV light. Traces light up at each hop: "+TRACES;
+    G.fromTo(lamp2,{"--p":0},{"--p":6,ease:"none",scrollTrigger:{trigger:pbox,start:"top 75%",end:()=>curLay==="tall"?"bottom 50%":"bottom 35%",scrub:true,invalidateOnRefresh:true}});
+   }
+   return()=>{plateStill(false);plateTL=null;};
+  }
+  if(wide){
+   /* full, autoplay: the lamp visits each hop, pauses on it, then floods the whole plate so every trace stays readable */
+   pcap.textContent="The lamp sweeps along the network and traces light up at each hop: "+TRACES;
+   plateFull=true;
+   plateTL=G.timeline({paused:true,defaults:{ease:"power2.inOut"}});
+   plateTL.fromTo(P.st,{x:()=>plPt(0).x,y:()=>plPt(0).y,R:plR,s:0},{x:()=>plPt(0).x,y:()=>plPt(0).y,R:plR,s:1,duration:.35,ease:"power2.out",onUpdate:P.paint});
+   for(let i=1;i<5;i++)plateTL.to(P.st,{x:()=>plPt(i).x,y:()=>plPt(i).y,duration:.5,onUpdate:P.paint},"+=.22");
+   plateTL.to(P.st,{x:()=>flood().x,y:()=>flood().y,R:()=>flood().R,duration:.7,onUpdate:P.paint},"+=.3")
+    .fromTo(lamp2,{"--gl":1},{"--gl":.08,duration:.7},"<");
+   arm();
+  }else{
+   pcap.textContent="Scroll to sweep the lamp along the network. Traces light up at each hop: "+TRACES;
+   const tl=G.timeline({defaults:{ease:"power1.inOut",duration:1},scrollTrigger:{trigger:pbox,start:"top 72%",end:()=>curLay==="tall"?"bottom 45%":"bottom 30%",scrub:.7,invalidateOnRefresh:true}});
+   tl.fromTo(P.st,{x:()=>plPt(0).x,y:()=>plPt(0).y,R:plR,s:0},{x:()=>plPt(0).x,y:()=>plPt(0).y,R:plR,s:1,duration:.5,ease:"power2.out",onUpdate:P.paint});
+   for(let i=1;i<5;i++)tl.to(P.st,{x:()=>plPt(i).x,y:()=>plPt(i).y,onUpdate:P.paint});
+   tl.to({},{duration:.35});
+  }
+  /* links draw in once */
+  if(window.DrawSVGPlugin)G.from($$(".lk",pbox),{drawSVG:0,duration:.8,ease:"power2.inOut",stagger:.1,scrollTrigger:{trigger:pbox,start:"top 85%",once:true}});
+  return()=>{plateTL=null;plateFull=false;P.st.s=0;P.paint();pcap.textContent=capScroll;};
+ });
+ new ResizeObserver(()=>{
+  if(buildPlate())ScrollTrigger.refresh();
+  /* a finished sweep keeps covering the plate after a resize */
+  if(plateFull&&plateTL&&plateTL.progress()===1){Object.assign(P.st,flood());P.paint();}
+ }).observe(pbox);
+
+ /* full motion, or a calm version for people whose device asks for reduced motion: fades and in-place drawing, nothing travels */
+ mm.add({full:"(prefers-reduced-motion: no-preference)",calm:"(prefers-reduced-motion: reduce)"},c=>{
+  const calm=c.conditions.calm,Y=v=>calm?{}:{y:v},X=v=>calm?{}:{x:v};
+  /* hero: the document prints itself */
+  const paths=$$("path",ros);
+  const tl=G.timeline({delay:.15});
+  tl.from(".micro i",calm?{opacity:0,duration:1.2}:{scaleX:i=>i<2?0:1,scaleY:i=>i<2?1:0,transformOrigin:"0 0",duration:1.1,stagger:.05},0)
+    .from("#under",{opacity:0,duration:1.6,ease:"power1.out"},0);
+  if(window.DrawSVGPlugin)tl.from(paths,{drawSVG:"0%",duration:1.9,ease:"power2.inOut",stagger:{each:.018,from:"end"}},.1);
+  tl.from($$(".core div",hi),{...(calm?{}:{scale:.6}),opacity:0,duration:.9},.9);
+  if(calm)tl.from($$(".nm",hi),{opacity:0,duration:1.1,stagger:.18,ease:"power1.out"},.25);
+  else if(window.SplitText){
+   const sp=SplitText.create($$(".nm",hi),{type:"chars",mask:"chars"});
+   tl.from(sp.chars,{yPercent:110,duration:1,stagger:.03},.25).call(()=>sp.revert(),null,">");
+  }
+  tl.from($$(".ser span",hi),{...(calm?{}:{yPercent:-90}),opacity:0,duration:.5,stagger:.045,ease:calm?"power1.out":"back.out(2)"},.5)
+    .from($$(".doc-h>span:first-child, .fields>div, .lead, .cta>*, .hint",hi),{...Y(14),opacity:0,duration:.7,stagger:.045},.6);
+  /* the lamp demonstrates itself once */
+  if(!calm)tl.add(()=>{
+   if(on)return;
+   const r=$(".ros",hi).getBoundingClientRect(),h=hero.getBoundingClientRect(),gr=$(".ghost",clone).getBoundingClientRect(),ur=uvl.getBoundingClientRect(),g={left:gr.left-ur.left+h.left,top:gr.top-ur.top+h.top,width:gr.width,height:gr.height};
+   if(r.bottom<0||h.bottom<200)return;
+   const cx=r.left-h.left+r.width/2,cy=r.top-h.top+r.height/2;
+   H.st.R=heroR();H.st.x=cx-r.width*.35;H.st.y=cy-r.height*.2;
+   demo=G.timeline({onUpdate:H.paint,onComplete:()=>{demo=null;}})
+    .to(H.st,{s:1,duration:.6,ease:"expo.out",onUpdate:H.paint})
+    .to(H.st,{x:cx+r.width*.1,y:cy,duration:1.1,ease:"power2.inOut",onUpdate:H.paint},"<.1")
+    .to(H.st,{x:g.left-h.left+g.width*.55,y:g.top-h.top+g.height*.5,duration:1,ease:"power2.inOut",onUpdate:H.paint})
+    .to(H.st,{s:0,duration:.4,ease:"power2.in",onUpdate:H.paint},"+=.5")
+    .fromTo(btn,{boxShadow:"0 0 0 0 #8a5cff80"},{boxShadow:"0 0 0 10px #8a5cff00",duration:.9,ease:"power2.out",clearProps:"boxShadow"},"<");
+  },"+=.4");
+
+  /* slow rosette drift, paused off screen */
+  if(!calm){
+   const spin=G.to($$(".ros .rr"),{rotation:360,duration:320,ease:"none",repeat:-1});
+   ScrollTrigger.create({trigger:hero,start:"top bottom",end:"bottom top",onToggle:s=>s.isActive?spin.resume():spin.pause()});
+  }
+
+  /* about: lines lift through a mask */
+  if(calm)G.from(".split",{opacity:0,duration:1,scrollTrigger:{trigger:".split",start:"top 80%",once:true}});
+  else if(window.SplitText)SplitText.create(".split",{type:"lines",mask:"lines",aria:"none",autoSplit:true,onSplit:s=>G.from(s.lines,{yPercent:105,duration:1,stagger:.08,scrollTrigger:{trigger:".split",start:"top 80%",once:true}})});
+  G.from("#about .body>p:not(.split), #about .open li",{...Y(16),opacity:0,duration:.8,stagger:.06,scrollTrigger:{trigger:"#about .body",start:"top 62%",once:true}});
+
+  /* experience: each entry is stamped */
+  $$(".entry").forEach(en=>{
+   const s=$(".stamp",en),rot=s.classList.contains("s1")?-9:6;
+   const t=G.timeline({scrollTrigger:{trigger:en,start:"top 78%",once:true}});
+   if(calm)t.from(s,{opacity:0,duration:.6,ease:"power1.out"});
+   else t.from(s,{scale:1.9,opacity:0,rotation:rot+14,duration:.34,ease:"power3.in"})
+    .to(s,{scale:1.035,duration:.07,ease:"power1.out"})
+    .to(s,{scale:1,duration:.35,ease:"power2.out"});
+   t.from($$("h3,.org,li",en),{...X(-14),opacity:0,duration:.6,stagger:.05},.22);
+  });
+
+  /* project: steps and tools land as a list */
+  G.from("#project .steps li, #project .tools li",{...Y(14),opacity:0,duration:.6,stagger:.06,scrollTrigger:{trigger:"#project .ptext",start:"top 75%",once:true}});
+
+  /* skills: microprint rules print left to right, then the row */
+  G.set(".lr .mp",{scaleX:0});G.set(".lr h3,.lr p",{opacity:0,...Y(12)});
+  ScrollTrigger.batch(".lr",{start:"top 86%",once:true,onEnter:els=>{
+   G.to(els.map(e=>$(".mp",e)),{scaleX:1,duration:1.1,ease:"power3.inOut",stagger:.09});
+   G.to(els.flatMap(e=>[$("h3",e),$("p",e)]),{opacity:1,...(calm?{}:{y:0}),duration:.7,stagger:.05,delay:.15});
+  }});
+
+  /* labs + education */
+  G.from("#labs .plat>div",{...Y(20),opacity:0,duration:.8,stagger:.1,scrollTrigger:{trigger:"#labs .plat",start:"top 78%",once:true}});
+  G.from("#labs .edu",{...(calm?{opacity:0}:{clipPath:"inset(0 0 100% 0)"}),duration:1.1,ease:"power3.inOut",scrollTrigger:{trigger:"#labs .edu",start:"top 80%",once:true}});
+
+  /* contact: the machine-readable zone prints character by character */
+  if(window.SplitText){
+   const m=SplitText.create(".mrz .ml",{type:"chars"});
+   G.from(m.chars,{opacity:0,duration:.01,stagger:.014,ease:"none",scrollTrigger:{trigger:".mrz",start:"top 92%",once:true}});
+  }
+  if(!calm)G.from("#contact .mail",{y:18,duration:.8,scrollTrigger:{trigger:"#contact .mail",start:"top 92%",once:true}});
+  G.from("#contact .facts li",{...Y(18),opacity:0,duration:.8,stagger:.08,scrollTrigger:{trigger:"#contact .facts",start:"top 92%",once:true}});
+ });
+ document.fonts&&document.fonts.ready.then(()=>ScrollTrigger.refresh());
+}
+}
+</script>
+</body>
+</html>
